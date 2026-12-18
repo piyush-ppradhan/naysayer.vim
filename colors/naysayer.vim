@@ -14,8 +14,8 @@ set t_md=
 hi Normal         guifg=#dec4a3 guibg=#062329
 hi SignColumn     guibg=#062329
 hi CursorLine     guibg=#062329 guifg=#dec4a3
-hi StatusLine     guibg=#062329 guifg=#dec4a3
-hi StatusLineNC   guibg=#dec4a3 guifg=#062329
+hi StatusLineNC   guibg=#062329 guifg=#dec4a3
+hi StatusLine     guibg=#062329 guifg=#dec4a3 cterm=bold gui=bold
 hi VertSplit      guifg=#dec4a3 guibg=#062329
 hi StatusLineTerm guifg=#062329 guibg=#dec4a3
 

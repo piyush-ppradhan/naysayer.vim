@@ -9,8 +9,8 @@ local function groups()
 		["@variable"] = { fg = fg, bg = bg },
 		SignColumn = { bg = bg },
 		CursorLine = { fg = fg, bg = bg },
-		StatusLine = { fg = fg, bg = bg },
-		StatusLineNC = { fg = bg, bg = fg },
+		StatusLine = { fg = fg, bg = bg, bold = true },
+		StatusLineNC = { fg = fg, bg = bg },
 		VertSplit = { fg = fg, bg = bg },
 		StatusLineTerm = { fg = bg, bg = fg },
 
