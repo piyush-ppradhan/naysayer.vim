@@ -22,7 +22,7 @@ hi StatusLineTerm guifg=#062329 guibg=#dec4a3
 
 hi Comment        guifg=#15ed05
 hi String         guifg=#22b59e
-hi Identifier     guifg=#efefef
+hi Identifier     guifg=#dec4a3 guibg=#062329
 hi Keyword        guifg=#ffffff gui=NONE
 hi Type           guifg=#8cde94 gui=NONE
 hi Function       guifg=#dec4a3

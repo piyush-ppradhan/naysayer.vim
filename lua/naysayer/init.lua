@@ -17,7 +17,7 @@ local function groups()
 
 		Comment = { fg = "#15ed05" },
 		String = { fg = "#22b59e" },
-		Identifier = { fg = "#efefef" },
+		Identifier = { fg = fg },
 		Statement = { fg = fg },
 		Keyword = { fg = "#ffffff" },
 		Type = { fg = "#8cde94" },
