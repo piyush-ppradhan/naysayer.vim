@@ -12,6 +12,7 @@ endif
 set t_md=
 
 hi Normal         guifg=#dec4a3 guibg=#062329
+hi NormalFloat    guifg=#dec4a3 guibg=#062329
 hi SignColumn     guibg=#062329
 hi CursorLine     guibg=#062329 guifg=#dec4a3
 hi StatusLineNC   guibg=#062329 guifg=#dec4a3

@@ -7,6 +7,7 @@ local function groups()
 	return {
 		Normal = { fg = fg, bg = bg },
 		["@variable"] = { fg = fg, bg = bg },
+		NormalFloat = { fg = fg, bg = bg },
 		SignColumn = { bg = bg },
 		CursorLine = { fg = fg, bg = bg },
 		StatusLine = { fg = fg, bg = bg, bold = true },
